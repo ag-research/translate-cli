@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -e
+set -u
+set -o pipefail
+
+deno run --allow-net=127.0.0.1:11434 main.ts "$*"
