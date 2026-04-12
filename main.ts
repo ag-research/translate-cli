@@ -40,7 +40,7 @@ const main = async () => {
   const resultGenerator = translateGemma.translate({
     sourceLanguage: translateGemma.normalizeLanguage(rawSourceLanguage),
     targetLanguage: translateGemma.normalizeLanguage(rawTargetLanguage),
-    source: source,
+    source,
   });
   const resultStream = asyncIterableToReadableStream(resultGenerator);
   await resultStream.pipeTo(Deno.stdout.writable);
