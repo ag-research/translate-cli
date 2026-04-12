@@ -1,6 +1,7 @@
-import { eld } from "eld/extrasmall";
 import { toText } from "@std/streams";
 import * as translateGemma from "./translate-gemma.ts";
+// Larger detectors are slower for a very marginal improvement; extra small is fine.
+import { eld } from "eld/extrasmall";
 
 const asyncIterableToReadableStream = (
   iterable: AsyncIterable<string>,
