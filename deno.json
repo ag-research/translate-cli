@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "module": "esnext",
+    "noImplicitReturns": true,
+    "noUncheckedIndexedAccess": true
+  },
+  "imports": {
+    "@std/streams": "jsr:@std/streams@^1.0.17",
+    "eld": "npm:eld@^2.0.3",
+    "ollama": "npm:ollama@^0.6.3"
+  }
+}
