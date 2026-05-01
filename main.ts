@@ -35,7 +35,7 @@ const main = async () => {
     Deno.exit(1);
   }
 
-  const { locale: rawTargetLanguage } = Intl.DateTimeFormat().resolvedOptions();
+  const rawTargetLanguage = navigator.language;
 
   const resultGenerator = translateGemma.translate({
     sourceLanguage: translateGemma.normalizeLanguage(rawSourceLanguage),
